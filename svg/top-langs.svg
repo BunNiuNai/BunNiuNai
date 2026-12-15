@@ -1,14 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="200" viewBox="0 0 420 200">
-  <rect width="420" height="200" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
-  <text x="20" y="32" fill="#667eea" font-family="Segoe UI, Ubuntu, sans-serif" font-size="18" font-weight="700">🔧 最常用语言</text>
-  <line x1="20" y1="42" x2="400" y2="42" stroke="#e5e7eb" stroke-width="0.5" opacity="0.3"/>
-  <text x="24" y="62" fill="#1f2937" font-family="Segoe UI, sans-serif" font-size="12">Python</text>
-  <rect x="110" y="52" width="286" height="12" rx="2" fill="#3776AB" opacity="0.8"/>
-  <text x="396" y="62" fill="#6b7280" font-family="Segoe UI, sans-serif" font-size="11" text-anchor="end">60.0%</text>
-  <text x="24" y="86" fill="#1f2937" font-family="Segoe UI, sans-serif" font-size="12">Go</text>
-  <rect x="110" y="76" width="95" height="12" rx="2" fill="#00ADD8" opacity="0.8"/>
-  <text x="396" y="86" fill="#6b7280" font-family="Segoe UI, sans-serif" font-size="11" text-anchor="end">20.0%</text>
-  <text x="24" y="110" fill="#1f2937" font-family="Segoe UI, sans-serif" font-size="12">Java</text>
-  <rect x="110" y="100" width="95" height="12" rx="2" fill="#ED8B00" opacity="0.8"/>
-  <text x="396" y="110" fill="#6b7280" font-family="Segoe UI, sans-serif" font-size="11" text-anchor="end">20.0%</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="264" viewBox="0 0 420 264" fill="none" role="img" aria-labelledby="svgTitle">
+  <title id="svgTitle">最常用编程语言（按代码量统计）</title>
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="420" y2="264" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#101A33"/>
+      <stop offset="0.55" stop-color="#0B1326"/>
+      <stop offset="1" stop-color="#0A1120"/>
+    </linearGradient>
+    <linearGradient id="cardStroke" x1="0" y1="0" x2="420" y2="264" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE" stop-opacity="0.55"/>
+      <stop offset="0.45" stop-color="#334155" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0.35"/>
+    </linearGradient>
+    <filter id="cardBlur" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="32"/>
+    </filter>
+    <clipPath id="cardClip"><rect width="420" height="264" rx="20"/></clipPath>
+  </defs>
+<g clip-path="url(#cardClip)">
+  <rect width="420" height="264" fill="url(#cardBg)"/>
+  <circle cx="360" cy="12" r="86" fill="#0EA5E9" opacity="0.25" filter="url(#cardBlur)"/>
+  <circle cx="30" cy="260" r="86" fill="#6366F1" opacity="0.15" filter="url(#cardBlur)"/>
+</g>
+<rect x="0.5" y="0.5" width="419" height="263" rx="19.5" fill="none" stroke="url(#cardStroke)" stroke-width="1"/>
+<rect x="24" y="22" width="34" height="34" rx="10.88" fill="#22D3EE" fill-opacity="0.16" stroke="#22D3EE" stroke-opacity="0.38" stroke-width="1"/><g transform="translate(31.82 29.82) scale(0.7650)"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6" fill="none" stroke="#22D3EE" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g><text x="68" y="44.5" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', Arial, sans-serif" font-size="18" font-weight="700" fill="#F8FAFC">常用语言</text><text x="396" y="43" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#64748B" text-anchor="end">按代码量统计</text><circle cx="28" cy="78.0" r="3.3" fill="#00ADD8"/>
+<text x="40" y="82.0" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0">Go</text><text x="396" y="82.0" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#94A3B8" text-anchor="end">31.8%</text><rect x="24" y="90.0" width="372" height="6" rx="3" fill="#1E293B"/>
+<rect x="24" y="90.0" width="372.0" height="6" rx="3" fill="#00ADD8"/>
+<circle cx="28" cy="107.0" r="3.3" fill="#4B8BBE"/>
+<text x="40" y="111.0" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0">Python</text><text x="396" y="111.0" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#94A3B8" text-anchor="end">29.8%</text><rect x="24" y="119.0" width="372" height="6" rx="3" fill="#1E293B"/>
+<rect x="24" y="119.0" width="348.7" height="6" rx="3" fill="#4B8BBE"/>
+<circle cx="28" cy="136.0" r="3.3" fill="#60A5FA"/>
+<text x="40" y="140.0" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0">C++</text><text x="396" y="140.0" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#94A3B8" text-anchor="end">19.0%</text><rect x="24" y="148.0" width="372" height="6" rx="3" fill="#1E293B"/>
+<rect x="24" y="148.0" width="221.4" height="6" rx="3" fill="#60A5FA"/>
+<circle cx="28" cy="165.0" r="3.3" fill="#42B883"/>
+<text x="40" y="169.0" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0">Vue</text><text x="396" y="169.0" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#94A3B8" text-anchor="end">7.4%</text><rect x="24" y="177.0" width="372" height="6" rx="3" fill="#1E293B"/>
+<rect x="24" y="177.0" width="86.2" height="6" rx="3" fill="#42B883"/>
+<circle cx="28" cy="194.0" r="3.3" fill="#818CF8"/>
+<text x="40" y="198.0" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0">PowerShell</text><text x="396" y="198.0" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#94A3B8" text-anchor="end">4.7%</text><rect x="24" y="206.0" width="372" height="6" rx="3" fill="#1E293B"/>
+<rect x="24" y="206.0" width="54.9" height="6" rx="3" fill="#818CF8"/>
+<circle cx="28" cy="223.0" r="3.3" fill="#3B82F6"/>
+<text x="40" y="227.0" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0">TypeScript</text><text x="396" y="227.0" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#94A3B8" text-anchor="end">3.3%</text><rect x="24" y="235.0" width="372" height="6" rx="3" fill="#1E293B"/>
+<rect x="24" y="235.0" width="39.0" height="6" rx="3" fill="#3B82F6"/>
 </svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="224" viewBox="0 0 880 224" fill="none" role="img" aria-labelledby="svgTitle">
+  <title id="svgTitle">Hi, I&#x27;m BunNiuNai — Hello World</title>
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="880" y2="224" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0A1024"/>
+      <stop offset="0.5" stop-color="#10173A"/>
+      <stop offset="1" stop-color="#1A1236"/>
+    </linearGradient>
+    <linearGradient id="cardStroke" x1="0" y1="0" x2="880" y2="224" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#818CF8" stop-opacity="0.65"/>
+      <stop offset="0.5" stop-color="#334155" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#F472B6" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="56" y1="118" x2="410" y2="172" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#C7D2FE"/>
+      <stop offset="0.45" stop-color="#F0ABFC"/>
+      <stop offset="1" stop-color="#67E8F9"/>
+    </linearGradient>
+    <linearGradient id="orbGrad" x1="684" y1="58" x2="792" y2="166" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6366F1"/>
+      <stop offset="0.55" stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#EC4899"/>
+    </linearGradient>
+    <radialGradient id="orbGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#818CF8" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="heroBlur" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="52"/>
+    </filter>
+    <pattern id="dotGrid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.1" fill="#A5B4FC" fill-opacity="0.34"/>
+    </pattern>
+    <linearGradient id="dotFade" x1="56" y1="64" x2="430" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.7" stop-color="#8a8a8a"/>
+      <stop offset="1" stop-color="#000000"/>
+    </linearGradient>
+    <mask id="dotMask" maskUnits="userSpaceOnUse" x="56" y="64" width="420" height="146">
+      <rect x="56" y="64" width="420" height="146" fill="url(#dotFade)"/>
+    </mask>
+    <clipPath id="cardClip"><rect width="880" height="224" rx="24"/></clipPath>
+    <clipPath id="tagClip">
+      <rect x="52" y="184" width="124" height="24">
+        <animate attributeName="width" values="0;124;124;124;0" keyTimes="0;0.16;0.82;0.98;1" dur="7s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+<g clip-path="url(#cardClip)">
+  <rect width="880" height="224" fill="url(#heroBg)"/>
+  <circle cx="120" cy="-30" r="170" fill="#4F46E5" opacity="0.5" filter="url(#heroBlur)"/>
+  <circle cx="770" cy="30" r="140" fill="#C026D3" opacity="0.3" filter="url(#heroBlur)"/>
+  <circle cx="620" cy="250" r="130" fill="#06B6D4" opacity="0.22" filter="url(#heroBlur)"/>
+  <rect x="56" y="64" width="420" height="146" fill="url(#dotGrid)" mask="url(#dotMask)"/>
+  <circle cx="500" cy="54" r="2" fill="#A5B4FC" opacity="0.5"/>
+  <circle cx="588" cy="38" r="1.5" fill="#F0ABFC" opacity="0.6"/>
+  <circle cx="628" cy="70" r="1.8" fill="#67E8F9" opacity="0.55"/>
+  <circle cx="480" cy="196" r="1.6" fill="#F9A8D4" opacity="0.5"/>
+  <circle cx="840" cy="198" r="2" fill="#A5B4FC" opacity="0.45"/>
+  <circle cx="652" cy="206" r="1.5" fill="#67E8F9" opacity="0.5"/>
+  <circle cx="738" cy="112" r="96" fill="url(#orbGlow)"/>
+  <circle cx="738" cy="112" r="77" fill="none" stroke="#A5B4FC" stroke-opacity="0.34" stroke-width="1.5" stroke-dasharray="3 9">
+    <animateTransform attributeName="transform" type="rotate" from="0 738 112" to="360 738 112" dur="42s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="738" cy="112" r="63" fill="none" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1"/>
+  <circle cx="738" cy="112" r="54" fill="url(#orbGrad)" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="1"/>
+  <ellipse cx="718" cy="86" rx="21" ry="9" fill="#FFFFFF" opacity="0.14" transform="rotate(-28 718 86)"/>
+  <text x="738" y="130" text-anchor="middle" font-family="&#x27;Segoe UI&#x27;, &#x27;PingFang SC&#x27;, &#x27;Hiragino Sans GB&#x27;, &#x27;Microsoft YaHei&#x27;, &#x27;Noto Sans SC&#x27;, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="1" fill="#FFFFFF">BN</text>
+  <circle cx="797" cy="49" r="4.5" fill="#FBBF24"><animate attributeName="opacity" values="1;0.4;1" dur="3s" repeatCount="indefinite"/></circle>
+  <circle cx="664" cy="156" r="3.5" fill="#22D3EE"><animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" repeatCount="indefinite"/></circle>
+  <circle cx="811" cy="154" r="2.8" fill="#F472B6"/>
+  <rect x="56" y="36" width="142" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.15" stroke-width="1"/>
+  <circle cx="73" cy="50" r="3.2" fill="#34D399"><animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/></circle>
+  <text x="84" y="54" font-family="&#x27;Segoe UI&#x27;, &#x27;PingFang SC&#x27;, &#x27;Hiragino Sans GB&#x27;, &#x27;Microsoft YaHei&#x27;, &#x27;Noto Sans SC&#x27;, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.9" fill="#C7D2FE">HELLO WORLD</text>
+  <text x="56" y="108" font-family="&#x27;Segoe UI&#x27;, &#x27;PingFang SC&#x27;, &#x27;Hiragino Sans GB&#x27;, &#x27;Microsoft YaHei&#x27;, &#x27;Noto Sans SC&#x27;, Arial, sans-serif" font-size="27" font-weight="500" fill="#C7D2FE">Hi, I'm</text>
+  <text x="54" y="168" font-family="&#x27;Segoe UI&#x27;, &#x27;PingFang SC&#x27;, &#x27;Hiragino Sans GB&#x27;, &#x27;Microsoft YaHei&#x27;, &#x27;Noto Sans SC&#x27;, Arial, sans-serif" font-size="62" font-weight="800" letter-spacing="-1.4" fill="url(#nameGrad)">BunNiuNai</text>
+  <g clip-path="url(#tagClip)">
+    <text x="56" y="200" font-family="&#x27;Segoe UI&#x27;, &#x27;PingFang SC&#x27;, &#x27;Hiragino Sans GB&#x27;, &#x27;Microsoft YaHei&#x27;, &#x27;Noto Sans SC&#x27;, Arial, sans-serif" font-size="16" font-weight="500" fill="#94A3B8" textLength="118" lengthAdjust="spacing">→ Hello World</text>
+  </g>
+  <rect x="180" y="186" width="2.4" height="17" rx="1.2" fill="#67E8F9">
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="1.05s" repeatCount="indefinite"/>
+  </rect>
+</g>
+<rect x="0.5" y="0.5" width="879" height="223" rx="23.5" fill="none" stroke="url(#cardStroke)" stroke-width="1"/>
+</svg>

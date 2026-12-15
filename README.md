@@ -1,53 +1,53 @@
-<!-- 纯第一方方案：统计 SVG 由 GitHub Actions 自动生成 -->
-<!-- typing.svg 使用 readme-typing-svg 外部服务实现打字机动画 -->
+<!-- 统计卡片由 GitHub Actions 每日自动生成；直接修改 SVG 会在下次运行时被覆盖。 -->
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=700&size=28&pause=1200&color=000000&center=true&vCenter=true&width=500&height=60&lines=%F0%9F%91%8B+Hi%2C+I'm+BunNiuNai;%E2%86%92+Hello+World" alt="Typing SVG" />
-</div>
-
-<br>
-
-<div align="center">
-  <img src="./svg/badges.svg" alt="Badges" />
-</div>
-
-<br>
-
-
-## 🐍 贡献贪吃蛇
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BunNiuNai/BunNiuNai/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BunNiuNai/BunNiuNai/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/BunNiuNai/BunNiuNai/output/github-contribution-grid-snake.svg" />
-</picture>
-
-<br>
-
-## 🛠️ 技术栈
+<h2 align="center">👋 Hi, I'm BunNiuNai</h2>
 
 <p align="center">
-  <img src="./svg/tech-stack.svg" alt="Tech Stack" />
+  <img width="100%" src="./svg/hero.svg" alt="Hi, I'm BunNiuNai — Hello World" />
+</p>
+
+<p align="center">
+  <img width="100%" src="./svg/badges.svg" alt="GitHub 数据速览" />
 </p>
 
 <br>
 
-## 📊 GitHub 统计
+<h2 align="center">🐍 贡献贪吃蛇</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BunNiuNai/BunNiuNai/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BunNiuNai/BunNiuNai/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub 贡献贪吃蛇动画" src="https://raw.githubusercontent.com/BunNiuNai/BunNiuNai/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+<br>
+
+<h2 align="center">🛠️ 技术栈</h2>
+
+<p align="center">
+  <img width="100%" src="./svg/tech-stack.svg" alt="技术栈：Go、Python、C++、Vue、Git、VS Code" />
+</p>
+
+<br>
+
+<h2 align="center">📊 GitHub 统计</h2>
 
 <div align="center">
-  <img width="49%" src="./svg/stats.svg" alt="GitHub Stats" />
-  <img width="49%" src="./svg/top-langs.svg" alt="Top Languages" />
+  <img width="49%" src="./svg/stats.svg" alt="GitHub 统计概览" />
+  <img width="49%" src="./svg/top-langs.svg" alt="最常用编程语言（按代码量统计）" />
 </div>
 
 <br>
 
 <div align="center">
-  <img src="./svg/streak.svg" alt="GitHub Streak" />
+  <img width="100%" src="./svg/streak.svg" alt="GitHub 贡献热力图与连续贡献天数" />
 </div>
 
 <br>
 
-## 📫 联系我
+<h2 align="center">📫 联系我</h2>
 
 <div align="center">
 
@@ -61,5 +61,5 @@
 <br>
 
 <div align="center">
-  <img src="./svg/footer.svg" alt="Footer" />
+  <img width="100%" src="./svg/footer.svg" alt="Thanks for stopping by" />
 </div>

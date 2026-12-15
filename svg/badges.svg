@@ -1,14 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="36" viewBox="0 0 400 36">
-  <rect width="400" height="36" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
-  <text x="26" y="23" fill="#667eea" font-family="Segoe UI, sans-serif" font-size="13">👥</text>
-  <text x="46" y="23" fill="#1f2937" font-family="Segoe UI, sans-serif" font-size="12">关注者</text>
-  <text x="88" y="23" fill="#667eea" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">0</text>
-  <line x1="133" y1="8" x2="133" y2="28" stroke="#e5e7eb" stroke-width="0.5" opacity="0.5"/>
-  <text x="159" y="23" fill="#667eea" font-family="Segoe UI, sans-serif" font-size="13">★</text>
-  <text x="179" y="23" fill="#1f2937" font-family="Segoe UI, sans-serif" font-size="12">星标数</text>
-  <text x="221" y="23" fill="#667eea" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">3</text>
-  <line x1="266" y1="8" x2="266" y2="28" stroke="#e5e7eb" stroke-width="0.5" opacity="0.5"/>
-  <text x="292" y="23" fill="#667eea" font-family="Segoe UI, sans-serif" font-size="13">📦</text>
-  <text x="312" y="23" fill="#1f2937" font-family="Segoe UI, sans-serif" font-size="12">仓库数</text>
-  <text x="354" y="23" fill="#667eea" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">5</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="56" viewBox="0 0 880 56" fill="none" role="img" aria-labelledby="svgTitle">
+  <title id="svgTitle">GitHub 数据速览：关注者、星标、公开仓库、年度贡献</title>
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="880" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#101A33"/>
+      <stop offset="0.55" stop-color="#0B1326"/>
+      <stop offset="1" stop-color="#0A1120"/>
+    </linearGradient>
+    <linearGradient id="cardStroke" x1="0" y1="0" x2="880" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#818CF8" stop-opacity="0.55"/>
+      <stop offset="0.45" stop-color="#334155" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#F472B6" stop-opacity="0.35"/>
+    </linearGradient>
+    <filter id="cardBlur" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="32"/>
+    </filter>
+    <clipPath id="cardClip"><rect width="880" height="56" rx="16"/></clipPath>
+  </defs>
+<g clip-path="url(#cardClip)">
+  <rect width="880" height="56" fill="url(#cardBg)"/>
+  <circle cx="90" cy="50" r="80" fill="#6366F1" opacity="0.2" filter="url(#cardBlur)"/>
+  <circle cx="760" cy="-10" r="80" fill="#EC4899" opacity="0.16" filter="url(#cardBlur)"/>
+</g>
+<rect x="0.5" y="0.5" width="879" height="55" rx="15.5" fill="none" stroke="url(#cardStroke)" stroke-width="1"/>
+<circle cx="30" cy="28" r="3.5" fill="#A78BFA"/>
+<text x="44" y="33.5" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', Arial, sans-serif" font-size="12" font-weight="500" fill="#94A3B8">关注者</text><text x="196" y="33.5" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', Arial, sans-serif" font-size="15" font-weight="700" fill="#A78BFA" text-anchor="end">0</text><line x1="220" y1="16" x2="220" y2="40" stroke="#24304A" stroke-width="1"/>
+<circle cx="250" cy="28" r="3.5" fill="#FBBF24"/>
+<text x="264" y="33.5" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', Arial, sans-serif" font-size="12" font-weight="500" fill="#94A3B8">星标</text><text x="416" y="33.5" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', Arial, sans-serif" font-size="15" font-weight="700" fill="#FBBF24" text-anchor="end">3</text><line x1="440" y1="16" x2="440" y2="40" stroke="#24304A" stroke-width="1"/>
+<circle cx="470" cy="28" r="3.5" fill="#34D399"/>
+<text x="484" y="33.5" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', Arial, sans-serif" font-size="12" font-weight="500" fill="#94A3B8">公开仓库</text><text x="636" y="33.5" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', Arial, sans-serif" font-size="15" font-weight="700" fill="#34D399" text-anchor="end">6</text><line x1="660" y1="16" x2="660" y2="40" stroke="#24304A" stroke-width="1"/>
+<circle cx="690" cy="28" r="3.5" fill="#818CF8"/>
+<text x="704" y="33.5" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', Arial, sans-serif" font-size="12" font-weight="500" fill="#94A3B8">近一年贡献</text><text x="856" y="33.5" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', Arial, sans-serif" font-size="15" font-weight="700" fill="#818CF8" text-anchor="end">183</text></svg>
